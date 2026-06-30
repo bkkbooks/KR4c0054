@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR4c0054/SBCK/v1/juan/0
+seq: 0
+front:
+  text: 皇甫持正文集目録
+  hash: sha256:1a49c083c04dc387736db83becea24c6e36759b16e639ca60398adadc750be9b
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4c0054_SBCK_000-1a}
+body:
+  text: 皇甫湜字持正第一卷雜箸東還賦傷獨􅀌賦醉賦明分公是諭業岀丗春心壽顔子辯悲汝南子桑第二卷論序夷恵清和論編年紀傳論東晉元魏正閏論荀孟言性論送丘儒序送簡師序送孫生序送王膠序顧况詩集序第三卷制策制䇿一道第四卷書上李大夫書論進奉書荅李生第一書荅李生第二書與李生第三書荅劉敦質書第五卷記朝陽樓記校江縣南亭記廬陵縣令㕔壁記吉州剌史㕔壁記荆南節度判官㕔壁記第六卷碑銘韓文公神道碑韓文公墓銘廬陵香城寺碑護國寺威師碣􅀕栁子厚文佷石銘讓風皇甫持正文集目録終
+  hash: sha256:4d33ac59da0415a1bf13623bc5916ca3da1034c414eadd9f4a554627fcb89508
+metadata:
+  title: 皇甫持正文集
+  edition:
+    short: SBCK
+    label: 【四部叢刊】
+  date: '2015-09-11 08:18:59.284822'
+  source:
+    repository: kanripo
+    path: KR4c0054/KR4c0054_000.txt
+hash: sha256:7d657cc1e9b5cff9d591392f1f811d1af5c78c58a7075abe27aba458afa0e5bf

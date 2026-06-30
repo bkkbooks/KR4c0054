@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4c0054/WYG/v1/juan/5
+seq: 5
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 皇甫持正文集
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-09-11 08:18:59.284822'
+  source:
+    repository: kanripo
+    path: KR4c0054/KR4c0054_005.txt
+hash: sha256:157d51c0426fa2b9220b0dfbd23bee2216aed5c752e07cdd387bdef1feaf3b30

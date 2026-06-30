@@ -1,0 +1,271 @@
+canonical_identifier: bkk:krp/KR4c0054/bkk/v1/markers/0
+seq: 0
+markers:
+  front:
+  - {type: 'kr:newline', offset: 0, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl1}
+  - {type: line-break, offset: 0, content: '', id: KR4c0054_SBCK_000-1a01}
+  - {type: variant, offset: 0, length: 0, content: '', WYG: 欽定四庫全書集部二}
+  - {type: page-break, offset: 0, content: '', id: KR4c0054_WYG_000-1a, image: WYG1078/WYG1078-0063a.png}
+  - {type: variant, offset: 4, length: 1, content: 文, WYG: ''}
+  - {type: variant, offset: 6, length: 2, content: 目録, WYG: 别集類一唐提要臣等謹案皇甫持正集六巻唐}
+  body:
+  - {type: 'kr:newline', offset: 0, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl1}
+  - {type: line-break, offset: 0, content: '', id: KR4c0054_SBCK_000-1a02}
+  - {type: indent, offset: 0, content: 　　　　　　　　　, id: KR4c0054_krp_000-bkkind1}
+  - {type: indent, offset: 2, content: 　, id: KR4c0054_krp_000-bkkind2}
+  - {type: indent, offset: 3, content: 　, id: KR4c0054_krp_000-bkkind3}
+  - {type: variant, offset: 3, length: 1, content: 字, WYG: 撰湜睦州人}
+  - {type: 'kr:newline', offset: 6, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl2}
+  - {type: line-break, offset: 6, content: '', id: KR4c0054_SBCK_000-1a03}
+  - {type: indent, offset: 6, content: 　, id: KR4c0054_krp_000-bkkind4}
+  - {type: variant, offset: 6, length: 1, content: 第, WYG: 其字也元和元年進士解褐為陸渾尉仕至工部郎中卞急使氣數忤同省求分司裴度特愛之辟為東都判官其集唐志作三巻晁公武讀書志作六巻雜文三十八篇與今本合唐書本傳載湜為度作光福寺碑文酣飲援筆立就度贈車馬繒綵甚厚湜曰吾自為顧況集序未嘗許人今碑字三千}
+  - {type: page-break, offset: 6, content: '', id: KR4c0054_WYG_000-1b, image: WYG1078/WYG1078-0063b.png}
+  - {type: variant, offset: 8, length: 15, content: 卷雜箸東還賦傷獨孤賦醉賦明分公, WYG: 字三縑何遇我薄耶髙彥休唐闕史亦載}
+  - {type: 'kr:newline', offset: 9, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl3}
+  - {type: line-break, offset: 9, content: '', id: KR4c0054_SBCK_000-1a04}
+  - {type: indent, offset: 9, content: 　　, id: KR4c0054_krp_000-bkkind5}
+  - {type: 'kr:newline', offset: 11, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl4}
+  - {type: line-break, offset: 11, content: '', id: KR4c0054_SBCK_000-1a05}
+  - {type: indent, offset: 11, content: 　　　, id: KR4c0054_krp_000-bkkind6}
+  - {type: indent, offset: 14, content: 　, id: KR4c0054_krp_000-bkkind7}
+  - {type: variant, offset: 16, length: 1, content: 孤, SBCK: 􅀌}
+  - {type: 'kr:newline', offset: 18, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl5}
+  - {type: line-break, offset: 18, content: '', id: KR4c0054_SBCK_000-1a06}
+  - {type: indent, offset: 18, content: 　　　, id: KR4c0054_krp_000-bkkind8}
+  - {type: indent, offset: 20, content: 　, id: KR4c0054_krp_000-bkkind9}
+  - {type: 'kr:newline', offset: 22, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl6}
+  - {type: line-break, offset: 22, content: '', id: KR4c0054_SBCK_000-1a07}
+  - {type: indent, offset: 22, content: 　　　, id: KR4c0054_krp_000-bkkind10}
+  - {type: indent, offset: 24, content: 　, id: KR4c0054_krp_000-bkkind11}
+  - {type: variant, offset: 24, length: 16, content: 諭業岀丗春心壽顔子辯悲汝南子桑第, WYG: 碑併記其字數甚詳盖實有是作非史之謬然此本僅載況集序而碑文已佚即集古金石}
+  - {type: 'kr:newline', offset: 26, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl7}
+  - {type: line-break, offset: 26, content: '', id: KR4c0054_SBCK_000-1a08}
+  - {type: indent, offset: 26, content: 　　　, id: KR4c0054_krp_000-bkkind12}
+  - {type: substitution, offset: 26, original: 岀, replacement: 出, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3195}}
+  - {type: indent, offset: 28, content: 　, id: KR4c0054_krp_000-bkkind13}
+  - {type: 'kr:newline', offset: 30, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl8}
+  - {type: line-break, offset: 30, content: '', id: KR4c0054_SBCK_000-1a09}
+  - {type: indent, offset: 30, content: 　　　, id: KR4c0054_krp_000-bkkind14}
+  - {type: substitution, offset: 33, original: 辯, replacement: 辨, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4109}}
+  - {type: indent, offset: 34, content: 　, id: KR4c0054_krp_000-bkkind15}
+  - {type: 'kr:newline', offset: 39, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl9}
+  - {type: line-break, offset: 39, content: '', id: KR4c0054_SBCK_000-1a10}
+  - {type: indent, offset: 39, content: 　, id: KR4c0054_krp_000-bkkind16}
+  - {type: variant, offset: 41, length: 8, content: 卷論序夷恵清和論, WYG: 録已均不載此碑殆唐末尚存故彥休得見五代兵燹遂已亡失歟足證此本為宋人重編非唐時之舊矣其文與李翺同出韓愈翺得愈之醇而湜得愈之竒其答李生三書盛氣攻辨又甚于愈然如}
+  - {type: page-break, offset: 41, content: '', id: KR4c0054_WYG_000-2a, image: WYG1078/WYG1078-0064a.png}
+  - {type: 'kr:newline', offset: 42, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl10}
+  - {type: line-break, offset: 42, content: '', id: KR4c0054_SBCK_000-1a11}
+  - {type: indent, offset: 42, content: 　　, id: KR4c0054_krp_000-bkkind17}
+  - {type: 'kr:newline', offset: 44, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl11}
+  - {type: line-break, offset: 44, content: '', id: KR4c0054_SBCK_000-1a12}
+  - {type: indent, offset: 44, content: 　　　, id: KR4c0054_krp_000-bkkind18}
+  - {type: substitution, offset: 45, original: 恵, replacement: 惠, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3652}}
+  - {type: indent, offset: 49, content: 　, id: KR4c0054_krp_000-bkkind19}
+  - {type: 'kr:newline', offset: 54, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl12}
+  - {type: page-break, offset: 54, content: '', id: KR4c0054_SBCK_000-1b}
+  - {type: 'kr:newline', offset: 54, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl13}
+  - {type: line-break, offset: 54, content: '', id: KR4c0054_SBCK_000-1b01}
+  - {type: indent, offset: 54, content: 　　　, id: KR4c0054_krp_000-bkkind20}
+  - {type: variant, offset: 54, length: 7, content: 東晉元魏正閏論, WYG: 孟子}
+  - {type: indent, offset: 61, content: 　, id: KR4c0054_krp_000-bkkind21}
+  - {type: variant, offset: 62, length: 1, content: 孟, WYG: 子}
+  - {type: 'kr:newline', offset: 66, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl14}
+  - {type: line-break, offset: 66, content: '', id: KR4c0054_SBCK_000-1b02}
+  - {type: indent, offset: 66, content: 　　　, id: KR4c0054_krp_000-bkkind22}
+  - {type: variant, offset: 66, length: 6, content: 送丘儒序送簡, WYG: 亦未嘗不持論平允鄭玉}
+  - {type: indent, offset: 70, content: 　, id: KR4c0054_krp_000-bkkind23}
+  - {type: variant, offset: 73, length: 11, content: 序送孫生序送王膠序顧况, WYG: 山遺文有與洪君實書曰所假皇甫集連日細看大抵不愜人意其言語叙次却是著力鋪排往往反傷工巧終無自然氣象其記文中又多叶韵語殊非大家類云云盖講學之家不甚解文章體例持論往往如斯不足據也集中無詩洪邁容齋隨筆嘗記其浯溪一篇以為風格無可採陸㳺跋湜集則以為自是傑作邁語為傳冩之誤今考此詩為論文而作李白集之大雅久不作一篇蘇軾集之我雖不工書一篇即是此格安可全詆㳺之所辨是也㳺集又有一跋謂司空圖論詩有皇甫祠部文集外所作亦為遒逸之語疑湜亦有}
+  - {type: page-break, offset: 73, content: '', id: KR4c0054_WYG_000-2b, image: WYG1078/WYG1078-0064b.png}
+  - {type: page-break, offset: 73, content: '', id: KR4c0054_WYG_000-3a, image: WYG1078/WYG1078-0064c.png}
+  - {type: 'kr:newline', offset: 74, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl15}
+  - {type: line-break, offset: 74, content: '', id: KR4c0054_SBCK_000-1b03}
+  - {type: indent, offset: 74, content: 　　　, id: KR4c0054_krp_000-bkkind24}
+  - {type: indent, offset: 78, content: 　, id: KR4c0054_krp_000-bkkind25}
+  - {type: 'kr:newline', offset: 82, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl16}
+  - {type: line-break, offset: 82, content: '', id: KR4c0054_SBCK_000-1b04}
+  - {type: indent, offset: 82, content: 　　　, id: KR4c0054_krp_000-bkkind26}
+  - {type: variant, offset: 86, length: 2, content: 序第, WYG: 又謂張文昌集無一篇文李習之集無一篇詩皆詩文各為集之故其説則不盡然}
+  - {type: 'kr:newline', offset: 87, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl17}
+  - {type: line-break, offset: 87, content: '', id: KR4c0054_SBCK_000-1b05}
+  - {type: indent, offset: 87, content: 　, id: KR4c0054_krp_000-bkkind27}
+  - {type: variant, offset: 89, length: 8, content: 卷制策制䇿一道第, WYG: 人非漠漠無聞之流果别有詩集文集豈有自唐以來都不著録者乎乾隆}
+  - {type: 'kr:newline', offset: 90, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl18}
+  - {type: line-break, offset: 90, content: '', id: KR4c0054_SBCK_000-1b06}
+  - {type: indent, offset: 90, content: 　　, id: KR4c0054_krp_000-bkkind28}
+  - {type: 'kr:newline', offset: 92, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl19}
+  - {type: line-break, offset: 92, content: '', id: KR4c0054_SBCK_000-1b07}
+  - {type: indent, offset: 92, content: 　　　, id: KR4c0054_krp_000-bkkind29}
+  - {type: 'kr:newline', offset: 96, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl20}
+  - {type: line-break, offset: 96, content: '', id: KR4c0054_SBCK_000-1b08}
+  - {type: indent, offset: 96, content: 　, id: KR4c0054_krp_000-bkkind30}
+  - {type: variant, offset: 98, length: 1, content: 卷, WYG: 十六年十月恭校上總纂官臣紀昀臣陸錫熊臣孫士毅總校官臣陸費墀欽定四庫全}
+  - {type: page-break, offset: 98, content: '', id: KR4c0054_WYG_001-1a, image: WYG1078/WYG1078-0065a.png}
+  - {type: 'kr:newline', offset: 99, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl21}
+  - {type: line-break, offset: 99, content: '', id: KR4c0054_SBCK_000-1b09}
+  - {type: indent, offset: 99, content: 　　, id: KR4c0054_krp_000-bkkind31}
+  - {type: 'kr:newline', offset: 100, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl22}
+  - {type: line-break, offset: 100, content: '', id: KR4c0054_SBCK_000-1b10}
+  - {type: indent, offset: 100, content: 　　　, id: KR4c0054_krp_000-bkkind32}
+  - {type: variant, offset: 100, length: 107, content: 上李大夫書論進奉書荅李生第一書荅李生第二書與李生第三書荅劉敦質書第五卷記朝陽樓記校江縣南亭記廬陵縣令㕔壁記吉州剌史㕔壁記荆南節度判官㕔壁記第六卷碑銘韓文公神道碑韓文公墓銘廬陵香城寺碑護國寺威師碣祭栁子厚文佷石銘讓風, WYG: ''}
+  - {type: indent, offset: 105, content: 　, id: KR4c0054_krp_000-bkkind33}
+  - {type: 'kr:newline', offset: 109, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl23}
+  - {type: line-break, offset: 109, content: '', id: KR4c0054_SBCK_000-1b11}
+  - {type: indent, offset: 109, content: 　　　, id: KR4c0054_krp_000-bkkind34}
+  - {type: substitution, offset: 109, original: 荅, replacement: 答, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3494}}
+  - {type: indent, offset: 115, content: 　, id: KR4c0054_krp_000-bkkind35}
+  - {type: substitution, offset: 115, original: 荅, replacement: 答, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3494}}
+  - {type: 'kr:newline', offset: 121, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl24}
+  - {type: line-break, offset: 121, content: '', id: KR4c0054_SBCK_000-1b12}
+  - {type: indent, offset: 121, content: 　　　, id: KR4c0054_krp_000-bkkind36}
+  - {type: indent, offset: 127, content: 　, id: KR4c0054_krp_000-bkkind37}
+  - {type: substitution, offset: 127, original: 荅, replacement: 答, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3494}}
+  - {type: 'kr:newline', offset: 132, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl25}
+  - {type: page-break, offset: 132, content: '', id: KR4c0054_SBCK_000-2a}
+  - {type: 'kr:newline', offset: 132, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl26}
+  - {type: line-break, offset: 132, content: '', id: KR4c0054_SBCK_000-2a01}
+  - {type: indent, offset: 132, content: 　, id: KR4c0054_krp_000-bkkind38}
+  - {type: 'kr:newline', offset: 135, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl27}
+  - {type: line-break, offset: 135, content: '', id: KR4c0054_SBCK_000-2a02}
+  - {type: indent, offset: 135, content: 　　, id: KR4c0054_krp_000-bkkind39}
+  - {type: 'kr:newline', offset: 136, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl28}
+  - {type: line-break, offset: 136, content: '', id: KR4c0054_SBCK_000-2a03}
+  - {type: indent, offset: 136, content: 　　　, id: KR4c0054_krp_000-bkkind40}
+  - {type: 'kr:newline', offset: 140, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl29}
+  - {type: line-break, offset: 140, content: '', id: KR4c0054_SBCK_000-2a04}
+  - {type: indent, offset: 140, content: 　　　, id: KR4c0054_krp_000-bkkind41}
+  - {type: 'kr:newline', offset: 146, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl30}
+  - {type: line-break, offset: 146, content: '', id: KR4c0054_SBCK_000-2a05}
+  - {type: indent, offset: 146, content: 　　　, id: KR4c0054_krp_000-bkkind42}
+  - {type: 'kr:newline', offset: 153, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl31}
+  - {type: line-break, offset: 153, content: '', id: KR4c0054_SBCK_000-2a06}
+  - {type: indent, offset: 153, content: 　　　, id: KR4c0054_krp_000-bkkind43}
+  - {type: 'kr:newline', offset: 160, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl32}
+  - {type: line-break, offset: 160, content: '', id: KR4c0054_SBCK_000-2a07}
+  - {type: indent, offset: 160, content: 　　　, id: KR4c0054_krp_000-bkkind44}
+  - {type: 'kr:newline', offset: 169, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl33}
+  - {type: line-break, offset: 169, content: '', id: KR4c0054_SBCK_000-2a08}
+  - {type: indent, offset: 169, content: 　, id: KR4c0054_krp_000-bkkind45}
+  - {type: 'kr:newline', offset: 172, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl34}
+  - {type: line-break, offset: 172, content: '', id: KR4c0054_SBCK_000-2a09}
+  - {type: indent, offset: 172, content: 　　, id: KR4c0054_krp_000-bkkind46}
+  - {type: 'kr:newline', offset: 174, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl35}
+  - {type: line-break, offset: 174, content: '', id: KR4c0054_SBCK_000-2a10}
+  - {type: indent, offset: 174, content: 　　　, id: KR4c0054_krp_000-bkkind47}
+  - {type: 'kr:newline', offset: 180, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl36}
+  - {type: line-break, offset: 180, content: '', id: KR4c0054_SBCK_000-2a11}
+  - {type: indent, offset: 180, content: 　　　, id: KR4c0054_krp_000-bkkind48}
+  - {type: 'kr:newline', offset: 185, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl37}
+  - {type: line-break, offset: 185, content: '', id: KR4c0054_SBCK_000-2a12}
+  - {type: indent, offset: 185, content: 　　　, id: KR4c0054_krp_000-bkkind49}
+  - {type: 'kr:newline', offset: 191, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl38}
+  - {type: page-break, offset: 191, content: '', id: KR4c0054_SBCK_000-2b}
+  - {type: 'kr:newline', offset: 191, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl39}
+  - {type: line-break, offset: 191, content: '', id: KR4c0054_SBCK_000-2b01}
+  - {type: indent, offset: 191, content: 　　　, id: KR4c0054_krp_000-bkkind50}
+  - {type: 'kr:newline', offset: 197, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl40}
+  - {type: line-break, offset: 197, content: '', id: KR4c0054_SBCK_000-2b02}
+  - {type: indent, offset: 197, content: 　　　, id: KR4c0054_krp_000-bkkind51}
+  - {type: variant, offset: 197, length: 1, content: 祭, SBCK: 􅀕}
+  - {type: 'kr:newline', offset: 202, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl41}
+  - {type: line-break, offset: 202, content: '', id: KR4c0054_SBCK_000-2b03}
+  - {type: indent, offset: 202, content: 　　　, id: KR4c0054_krp_000-bkkind52}
+  - {type: 'kr:newline', offset: 205, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl42}
+  - {type: line-break, offset: 205, content: '', id: KR4c0054_SBCK_000-2b04}
+  - {type: indent, offset: 205, content: 　　　, id: KR4c0054_krp_000-bkkind53}
+  - {type: 'kr:newline', offset: 207, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl43}
+  - {type: line-break, offset: 207, content: '', id: KR4c0054_SBCK_000-2b05}
+  - {type: variant, offset: 211, length: 1, content: 文, WYG: ''}
+  - {type: variant, offset: 213, length: 3, content: 目録終, WYG: 巻一}
+  - {type: 'kr:newline', offset: 216, content: '
+
+      ', id: KR4c0054_krp_000-bkkkrnewl44}
+  back: []
+hash: sha256:b9eb0ebb1c91c6a4d325fa0ad201f3362d857b1482a20a795fc728f4618d2d65
