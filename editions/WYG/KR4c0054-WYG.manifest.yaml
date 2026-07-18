@@ -25,12 +25,12 @@ assets:
   - {seq: 5, filename: KR4c0054_005-WYG.yaml, hash: 'sha256:157d51c0426fa2b9220b0dfbd23bee2216aed5c752e07cdd387bdef1feaf3b30'}
   - {seq: 6, filename: KR4c0054_006-WYG.yaml, hash: 'sha256:6ec11b07b97c110f9a5b1fba115c3f39010213843ea6c7b7e288d4f811ce5aed'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR4c0054_000-WYG.markers.yaml, hash: 'sha256:a663f4232c8b753a8e3f71bd7bbae7f0646a0bda1989c43e4b276d952984c239'}
-  - {seq: 1, role: markers, filename: assets/KR4c0054_001-WYG.markers.yaml, hash: 'sha256:6c0bcd9837122cbb1a5a2fa657a6445ccf81aa3b1184ed0bcc0f7d7f6d5a6dc3'}
-  - {seq: 2, role: markers, filename: assets/KR4c0054_002-WYG.markers.yaml, hash: 'sha256:f308b8239585c0a4aee24fd4b42f8a50c47cb482064b06f3f0c1fcfdf550d03d'}
+  - {seq: 0, role: markers, filename: assets/KR4c0054_000-WYG.markers.yaml, hash: 'sha256:763c049dda2677540da6c24dfc2b7ccb55fa3060432bb85f35ef224e505656fe'}
+  - {seq: 1, role: markers, filename: assets/KR4c0054_001-WYG.markers.yaml, hash: 'sha256:6e65e1fda4816ccc36984b641a5c2989df23faab2c7908c9d4b9e96c849bfd66'}
+  - {seq: 2, role: markers, filename: assets/KR4c0054_002-WYG.markers.yaml, hash: 'sha256:948b84d7048bd99c3d1b3ccae0cd4c98698c2bbaf36c06818b6a0eded44ff438'}
   - {seq: 3, role: markers, filename: assets/KR4c0054_003-WYG.markers.yaml, hash: 'sha256:f849fb87e1c7105526074f1f43ccece320f1dcd2b8f95e3060afcd06a46fa811'}
-  - {seq: 4, role: markers, filename: assets/KR4c0054_004-WYG.markers.yaml, hash: 'sha256:834b68949566f0338e11c9352b9bbdb8218059ecde78eed4d25479758ed4cada'}
-  - {seq: 6, role: markers, filename: assets/KR4c0054_006-WYG.markers.yaml, hash: 'sha256:7e8deadbeb44142e53977ad9dd3cbd593dd9b94fcab5c33137e2aee5dfb5aaf7'}
+  - {seq: 4, role: markers, filename: assets/KR4c0054_004-WYG.markers.yaml, hash: 'sha256:a58383a902ba67eb363ee714899ec81f77092e267b20d599e3c7351418ec8316'}
+  - {seq: 6, role: markers, filename: assets/KR4c0054_006-WYG.markers.yaml, hash: 'sha256:a4e1ac22731f6e5ab369cb3266005e865723afd524262ee487a45098c7d316d0'}
 table_of_contents:
 - ref:
     seq: 0
@@ -92,4 +92,4 @@ table_of_contents:
   label: juan 006
   type: section
   level: 1
-hash: sha256:d07b20ba5281ac6b4ffe91ad119b95431e2b6bcd94116b93f96815803dc19b66
+hash: sha256:dcaf7794a825d18c767ffd32e99c2ee626b4eecf12652e5f4f713d46f0b85ec9
